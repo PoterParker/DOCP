@@ -1131,6 +1131,26 @@ body:has(.floating-case-close) [data-text-editor] { bottom:calc(96px + env(safe-
 .portfolio-text-editing [data-activity-visual] editable-copy { pointer-events:auto; }
 .interaction-focus .focus-presentation:has(.core-image-stack) { grid-template-rows:auto minmax(0,1fr); }
 .interaction-focus .focus-presentation .focus-screen:has(.core-image-stack) { min-height:0; height:auto; aspect-ratio:auto; }
-.core-image-stack { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; padding:12px; background:#171c28; }
+.core-image-stack { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; padding:12px; background:#171c28; }
 .core-image-stack > img { display:block; width:100%; height:auto; object-fit:contain; border-radius:8px; }
-@media(max-width:600px) { .core-image-stack { gap:9px; padding:7px; }.core-image-stack > img { border-radius:5px; } }
+@media(max-width:600px) { .core-image-stack { grid-template-columns:minmax(0,1fr); gap:9px; padding:7px; }.core-image-stack > img { border-radius:5px; } }
+
+/* Center core-experience image groups within their canvas. */
+.interaction-focus .focus-presentation .focus-screen:has([data-activity-visual]),
+.interaction-focus .focus-presentation .focus-screen:has(.core-image-stack) { display:grid; align-items:center; }
+.core-image-stack { align-items:center; }
+/* Internships use the same compact type hierarchy as the project entries. */
+.career-entry-intern header,
+.career-entry-intern .career-entry-meta { padding-left:10px; border-left:2px solid color-mix(in srgb,var(--violet) 25%,transparent); }
+.career-entry-intern header { justify-content:flex-start; gap:5px 10px; }
+.career-entry-intern h3 { color:var(--paper); font-size:var(--career-body); line-height:1.65; font-weight:700; }
+.career-entry-intern header > span { color:var(--text-soft); }
+.career-entry-intern .career-entry-meta { margin-top:0; padding-top:3px; }
+.career-entry-intern .career-project-name { color:var(--text-soft); }
+
+/* Planning intent and player experience form two equal columns. */
+.focus-context { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:600px) { .focus-context { grid-template-columns:1fr; } }
+
+.focus-context dd mark { padding:0; background:none; color:var(--case-accent); font-weight:700; }
+.focus-context dd editable-copy span[style*="color"] { font-weight:700; }

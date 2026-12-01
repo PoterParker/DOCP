@@ -37,6 +37,9 @@ type Project = {
   role: string;
   duration: string;
   brief: string;
+  planningRequirement?: string;
+  playerExperience?: string;
+  coreProblem?: [string, string, string];
   challenge: string;
   decision: string;
   result: string;
@@ -69,6 +72,9 @@ type PreviewMedia = {
 const projects: Project[] = [
   {
     id: "coin-pusher",
+    coreProblem: ["解决多反馈并发下的","信息杂乱与收益不清","问题，通过单一操作焦点与多级反馈分层，兼顾操作爽感与收益可读性。"],
+    planningRequirement: "投币、炮击、连击与多级奖励同时发生，既要保留爽感，也要让玩家看清行动与收益的关系，并承接合作与付费目标。",
+    playerExperience: "以宝箱怪为视觉核心，把点击投币、掉币炮击与奖励反馈串成一条路径；用反馈层级区分即时收益、偶发惊喜和长线追求。",
     index: "01",
     category: "运营活动",
     title: "推币机",
@@ -98,6 +104,7 @@ const projects: Project[] = [
     highlights: [
       {
         title: "唯一操作焦点",
+        activityVisual: "coin-operation",
         summary: "把投币台放在画面中心，消耗、动作和掉落反馈围绕同一舞台发生，玩家无需在多个入口之间切换注意力。",
         screenIndex: 0,
         focusStep: 0,
@@ -131,6 +138,9 @@ const projects: Project[] = [
   },
   {
     id: "fishing-game",
+    coreProblem: ["让","短期收益与长期目标","有序抛出，关联玩法操作与付费表现，给玩家提供持续的循环和付费动力"],
+    planningRequirement: "轻量钓鱼需要持续参与的理由：以渔市订单和图鉴成就组织长短目标，并衔接鱼饵消耗与鱼竿成长的付费点。",
+    playerExperience: "以收线反馈建立即时满足，鱼市兑现短期收益、图鉴承接持续收集；鱼竿升级则说明投入如何改善后续钓鱼体验。",
     index: "02",
     category: "运营活动",
     title: "钓鱼游戏",
@@ -198,6 +208,9 @@ const projects: Project[] = [
   },
   {
     id: "team-competition",
+    coreProblem: ["解决单人活动改组队后","协作感弱、贡献难感知","的问题，以共同舞台串联分工与实时回显，让个人修建持续联动团队成果。"],
+    planningRequirement: "在原活动中加入小队协作，关键是让组队、个人贡献和共同建筑产生可见联系，避免合作只停留在邀请入口。",
+    playerExperience: "用总体舞台建立共同目标，在主页呈现四项建筑队伍的状态；个人修建通过建筑变化、阶段奖励和贡献进度回到团队体验。",
     index: "03",
     category: "运营活动",
     title: "组队竞赛活动",
@@ -261,6 +274,9 @@ const projects: Project[] = [
   },
   {
     id: "quarantine-gameplay",
+    coreProblem: ["通过操作节奏和引导设计，针对新玩法搭建有效的","核心体验流——轻易上手并建立价值认知体系",""],
+    planningRequirement: "将主机检疫玩法转为顺畅的 2D 竖屏交互；面对多工具、多判断规则，逐步完成“小游戏教学 → 世界观传达 → 资源识别”。",
+    playerExperience: "连续安排简单、有爽感的操作波峰，并穿插剧情引入世界观；先示范再撤去提示，让玩家逐渐独立判断，并认识经营资源的用途。",
     index: "04",
     category: "系统玩法",
     title: "检疫玩法",
@@ -330,6 +346,9 @@ const projects: Project[] = [
   },
   {
     id: "gem-workshop",
+    coreProblem: ["解决复杂养成","规则难懂、改造决策有顾虑","的问题，用槽位连线将共鸣关系可视化，并以同台预览和确认降低投入门槛。"],
+    planningRequirement: "宝石组合、共鸣技能与多种加工规则相互关联，需要让玩家理解搭配条件、属性变化及资源代价，知道下一步如何操作。",
+    playerExperience: "用槽位、连线与技能点亮解释共鸣关系；在同一工作台查看材料、比较属性并预览加工结果，把养成选择连接到战斗使用。",
     index: "05",
     category: "系统玩法",
     title: "宝石工坊",
@@ -393,6 +412,9 @@ const projects: Project[] = [
   },
   {
     id: "extraction-gameplay",
+    coreProblem: ["解决高风险玩法","代价不清、局内取舍低效","的问题，借保险保底与双背包并置对比，让投入、取舍与损益全程可预期。"],
+    planningRequirement: "战前投入、局内搜刮和撤离成败都有代价，需要在各决策时刻说明可投入、可带走与可能损失的资源。",
+    playerExperience: "战前集中查看投入并选择保险保障，局内对比战利品与背包空间，结算明确带回与损失，让玩家据此权衡下一次冒险。",
     index: "06",
     category: "系统玩法",
     title: "搜打撤玩法",
@@ -761,44 +783,45 @@ const initialPortfolioIds = new Set([
 ]);
 
 const portfolioProjects = projects.filter((project) => initialPortfolioIds.has(project.id));
+const allProjectsOrder = ["quarantine-gameplay", "fishing-game", "team-competition", "coin-pusher", "gem-workshop", "extraction-gameplay"];
 const categories: Array<"全部" | "运营活动" | "系统玩法"> = ["全部", "运营活动", "系统玩法"];
 
 const coreExperienceHeadlines: Record<string, [string, string, string]> = {
-  "基础奖励与神秘宝箱分层": ["箱子怪头顶呈现基础奖励，台面掉落的","神秘宝箱通过弹窗展开特殊奖励","。"],
-  "点金模式强化阶段爆发": ["以场景强化和倒计时突出","点金模式的阶段爆发","，让特殊时刻清楚可感。"],
-  "主操作钓鱼": ["围绕判定区与收线按钮，让玩家","看准时机完成钓鱼","，立即获得收获反馈。"],
-  "直接奖励渔市交易": ["钓到的鱼交付渔市订单，","直接奖励即时回显","，把收获转化为明确收益。"],
-  "成就奖励图鉴收集": ["从钓鱼页目标进入图鉴，让每次收获","推进收集与成就奖励","。"],
-  "商业化鱼竿升级礼包": ["把鱼竿提升收益、礼包内容与价格放在一起，让","购买价值对应钓鱼成长","。"],
-  "总体建筑目标与奖励": ["先展示舞台的总体建筑目标，再以","建成奖励承接共同建设","。"],
-  "组队机制与合作关系": ["通过好友邀请建立合作关系，成员与贡献进度","直接回到活动主页","。"],
-  "单体建筑目标与修建操作": ["目标、阶段奖励与修建操作集中呈现，让每一锤","推动可见的建筑进度","。"],
-  "商业化金锤加速礼包": ["金锤礼包明确加速收益与价格，购买后","在修建操作中回显倍率与时间","。"],
-  "唯一操作焦点": ["把", "操作集中在推币台", "，让消耗、掉落和奖励围绕同一画面发生。"],
-  "阶段爆发可预期": ["用进度和倒计时", "提前预告爆发", "，让玩家期待炮击与点金时刻。"],
-  "短反馈接入长目标": ["积分、击杀进度与兑换商店，让每次投币","继续推动长期目标","。"],
-  "主操作状态零歧义": ["通过角色动作区分待机、钓鱼与收获，让玩家", "一眼看懂当前状态", "。"],
-  "收获立刻转化价值": ["钓到的鱼可以", "直接交付订单", "，把收获转化为成长资源。"],
-  "长线目标自然外延": ["图鉴、今日目标与通行证，让一次钓鱼", "同时推进多个目标", "。"],
-  "四人分工一屏建立": ["把灯光、屏幕、音响和舞台拆成四项任务，让队员", "在同一屏完成分工", "。"],
-  "个人动作回写团队进度": ["每次修建同时更新个人任务与舞台进度，让", "个人贡献变成团队变化", "。"],
-  "阶段完成形成集体时刻": ["从单项完成到整体结算，用逐级奖励把四人的任务收束为", "共同完成的庆祝时刻", "。"],
-  "用连续幸存者建立学习曲线": ["每位幸存者教一个操作，让玩家从跟随示范逐步走向", "独立判断", "。"],
-  "让幸存者类型决定引导强度": ["教学角色给出明确提示，资源型不做引导，剧情人物则", "按故事约束去留", "。"],
-  "把检疫拆成可配置节点": ["将冲泥、身份核验和检测拆成节点，按人物需要", "组合检疫流程", "。"],
-  "冲泥与检测复用按住、拖动、反馈循环": ["冲泥与检测沿用", "按住、拖动、反馈", "的循环，更换工具也无需重学手势。"],
-  "让去留决定影响资源与剧情": ["拒绝让角色离开，批准连接资源或剧情，", "奖惩反馈校验玩家判断", "。"],
-  "让槽位关系直接解释共鸣": ["通过槽位和连线呈现搭配关系，让玩家", "放入宝石就能理解共鸣", "。"],
-  "让构筑结果即时回到战斗": ["搭配成立后点亮技能并提供使用入口，让", "构筑结果直接回到战斗", "。"],
-  "让多种加工共享同一上下文": ["切换加工方式时保留仓库与属性面板，让玩家", "始终在同一工作台操作", "。"],
-  "把高成本改造放在预览之后": ["合成先看消耗与产出，洗炼先对比新旧属性，", "确认收益后再投入资源", "。"],
-  "用批量与确认控制损失边界": ["分解支持批量选择，执行前汇总返还内容，", "提升效率也防止误删", "。"],
-  "战前先把风险选项摆上台面": ["英雄、装备、增益与入场花费集中展示，让玩家", "战前看清本轮投入", "。"],
-  "用保险箱定义可承受损失": ["保险箱明确容量与价格，让玩家提前选择", "失败时仍要保住的资源", "。"],
-  "局内信息围绕行动优先级分层": ["战斗信息优先显示，悬赏和背包按需展开，", "避免遮挡即时操作", "。"],
-  "双背包并置完成搜刷取舍": ["自己的背包与战利品并排展示，通过", "一次对比完成拾取与替换", "。"],
-  "让格子规则在拖拽中被理解": ["拖动时提示可用格、叠加与冲突，让玩家", "从操作反馈理解空间规则", "。"],
-  "结算明确保住什么、失去什么": ["结算分别展示保险箱、背包与损失，让玩家", "看清冒险的实际结果", "。"],
+  "基础奖励与神秘宝箱分层": ["固定奖励看进度，","偶发宝箱给惊喜","。"],
+  "点金模式强化阶段爆发": ["场景变化与倒计时，","突出阶段爆发","。"],
+  "主操作钓鱼": ["突出判定与收线，","先完成一次钓鱼","。"],
+  "直接奖励渔市交易": ["鱼获交付订单，","立即兑现收益","。"],
+  "成就奖励图鉴收集": ["钓鱼推进图鉴，","让收集持续积累","。"],
+  "商业化鱼竿升级礼包": ["鱼竿成长，","带动操作体验变化","。"],
+  "总体建筑目标与奖励": ["共同舞台与奖励，","建立合作目标","。"],
+  "组队机制与合作关系": ["队伍状态与进度，","回到同一主页","。"],
+  "单体建筑目标与修建操作": ["个人修建，","推动共同建筑变化","。"],
+  "商业化金锤加速礼包": ["倍率与时间，","让加速收益可见","。"],
+  "唯一操作焦点": ["投币、掉币、炮击，","围绕同一焦点","。"],
+  "阶段爆发可预期": ["用进度和倒计时","提前预告爆发","，让玩家期待炮击与点金时刻。"],
+  "短反馈接入长目标": ["击杀、积分与兑换，","承接长线追求","。"],
+  "主操作状态零歧义": ["通过角色动作区分待机、钓鱼与收获，让玩家","一眼看懂当前状态","。"],
+  "收获立刻转化价值": ["钓到的鱼可以","直接交付订单","，把收获转化为成长资源。"],
+  "长线目标自然外延": ["图鉴、今日目标与通行证，让一次钓鱼","同时推进多个目标","。"],
+  "四人分工一屏建立": ["把灯光、屏幕、音响和舞台拆成四项任务，让队员","在同一屏完成分工","。"],
+  "个人动作回写团队进度": ["每次修建同时更新个人任务与舞台进度，让","个人贡献变成团队变化","。"],
+  "阶段完成形成集体时刻": ["从单项完成到整体结算，用逐级奖励把四人的任务收束为","共同完成的庆祝时刻","。"],
+  "用连续幸存者建立学习曲线": ["先示范、再复习，","最后独立判断","。"],
+  "让幸存者类型决定引导强度": ["教学、经营、剧情，","采用不同引导强度","。"],
+  "把检疫拆成可配置节点": ["按人物需要，","组合检疫节点","。"],
+  "冲泥与检测复用按住、拖动、反馈循环": ["三种工具，","复用一套操作手势","。"],
+  "让去留决定影响资源与剧情": ["资源与剧情变化，","反馈去留判断","。"],
+  "让槽位关系直接解释共鸣": ["槽位与连线，","直接解释共鸣关系","。"],
+  "让构筑结果即时回到战斗": ["点亮共鸣技能，","把构筑带回战斗","。"],
+  "让多种加工共享同一上下文": ["多种加工，","保留同一比较上下文","。"],
+  "把高成本改造放在预览之后": ["先预览与对比，","再确认资源投入","。"],
+  "用批量与确认控制损失边界": ["批量分解前，","明确处理与返还内容","。"],
+  "战前先把风险选项摆上台面": ["英雄、装备与花费，","战前看清投入","。"],
+  "用保险箱定义可承受损失": ["选择保险箱，","提前划定损失边界","。"],
+  "局内信息围绕行动优先级分层": ["战斗信息优先，","详情按需展开","。"],
+  "双背包并置完成搜刷取舍": ["背包与战利品并置，","比较后再取舍","。"],
+  "让格子规则在拖拽中被理解": ["拖动时提示可用格、叠加与冲突，让玩家","从操作反馈理解空间规则","。"],
+  "结算明确保住什么、失去什么": ["成功与失败结算，","说明保留与损失","。"],
 };
 
 const quarantineVisualScreens = [
@@ -948,7 +971,9 @@ export default function Home() {
   };
 
   const visibleProjects = useMemo(
-    () => portfolioProjects.filter((project) => activeCategory === "全部" || project.category === activeCategory),
+    () => activeCategory === "全部"
+      ? [...portfolioProjects].sort((a, b) => allProjectsOrder.indexOf(a.id) - allProjectsOrder.indexOf(b.id))
+      : portfolioProjects.filter((project) => project.category === activeCategory),
     [activeCategory],
   );
 
@@ -1017,6 +1042,23 @@ export default function Home() {
       }
     }
     setIsDragging(false);
+  };
+
+  const expandProject = (projectId: string) => {
+    flushSync(() => {
+      setExpandedId(projectId);
+      setActiveHighlightIndex(0);
+    });
+    const card = document.getElementById(`project-${projectId}`);
+    if (!card) return;
+    const categoryBar = document.querySelector<HTMLElement>(".category-bar");
+    const stickyTop = categoryBar ? parseFloat(getComputedStyle(categoryBar).top) || 0 : 0;
+    const headerBottom = document.querySelector(".site-header")?.getBoundingClientRect().bottom ?? 0;
+    const inset = Math.max(stickyTop, headerBottom) + (categoryBar?.getBoundingClientRect().height ?? 0) + 20;
+    window.scrollTo({
+      top: Math.max(0, window.scrollY + card.getBoundingClientRect().top - inset),
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+    });
   };
 
   const collapseProject = (projectId: string) => {
@@ -1130,7 +1172,7 @@ export default function Home() {
         </div>
 
         <div className="project-list">
-          {visibleProjects.map((project) => {
+          {visibleProjects.map((project, visibleIndex) => {
             const expanded = expandedId === project.id;
             const activeHighlight = project.highlights?.[activeHighlightIndex];
             return (
@@ -1144,8 +1186,7 @@ export default function Home() {
                     if (expanded) {
                       collapseProject(project.id);
                     } else {
-                      setExpandedId(project.id);
-                      setActiveHighlightIndex(0);
+                      expandProject(project.id);
                     }
                   }}
                 >
@@ -1156,7 +1197,7 @@ export default function Home() {
                         <source src={project.coverVideoAsset} type="video/mp4" />
                       </video>
                     )}
-                    <span className="art-number">{project.index}</span>
+                    <span className="art-number">{String(visibleIndex + 1).padStart(2, "0")}</span>
                     {!project.coverAsset && !project.coverVideoAsset && <><div className="art-window window-back"><i /><i /><i /></div><div className="art-window window-front"><b /><span /><span /><em /></div></>}
                     <small>{project.category} / {project.year}</small>
                   </div>
@@ -1175,10 +1216,9 @@ export default function Home() {
                         <div className="case-section-heading focus-heading">
                           <h4 id={`focus-title-${project.id}`}><EditableText id="static.056">核心体验</EditableText></h4>
                         </div>
-                        <dl className="focus-context" aria-label={`${project.title}设计依据`}>
-                          <div><dt><EditableText id="static.057">问题</EditableText></dt><dd>{<EditableText id={project.id + '.challenge'}>{project.challenge}</EditableText>}</dd></div>
-                          <div><dt><EditableText id="static.058">决策</EditableText></dt><dd>{<EditableText id={project.id + '.decision'}>{project.decision}</EditableText>}</dd></div>
-                          <div><dt><EditableText id="static.059">结果</EditableText></dt><dd>{<EditableText id={project.id + '.result'}>{project.result}</EditableText>}</dd></div>
+                        <dl className="focus-context" aria-label={`${project.title}策划需求与玩家体验`}>
+                          <div><dt><EditableText id="context.planning-label">策划需求</EditableText></dt><dd><EditableText id={project.id + '.planningRequirement'}>{project.planningRequirement || project.challenge}</EditableText></dd></div>
+                          <div><dt><EditableText id="context.problem-label">体验设计导向</EditableText></dt><dd>{(() => { const [before, keyword, after] = project.coreProblem || ["", project.playerExperience || project.result, ""]; return <EditableText id={project.id + '.coreProblem'}>{before}<mark>{keyword}</mark>{after}</EditableText>; })()}</dd></div>
                         </dl>
                         <div className={`focus-stage focus-stage-${project.id}`} aria-live="polite">
                           <div className={`focus-presentation presentation-${project.id} highlight-${activeHighlightIndex + 1} ${project.id === "quarantine-gameplay" && activeHighlightIndex === 0 ? "is-tool-prototype" : ""}`}>
@@ -1233,7 +1273,6 @@ export default function Home() {
                       <section className="case-module document-showcase" aria-labelledby={`document-title-${project.id}`}>
                         <div className="case-section-heading document-heading">
                           <h4 id={`document-title-${project.id}`}><EditableText id="static.061">交互稿</EditableText></h4>
-                          <p><EditableText id="static.062">完整流程与页面逻辑。点击打开大图，使用滚轮缩放并拖动查看细节。</EditableText></p>
                         </div>
                         <div className="document-section">
                           <button
@@ -1252,7 +1291,6 @@ export default function Home() {
                     <section className={`case-module media-showcase video-${project.accent} ${project.video ? "has-video" : "screens-only"}`} aria-labelledby={`media-title-${project.id}`}>
                       <div className="case-section-heading media-heading">
                         <h4 id={`media-title-${project.id}`}><EditableText id="static.063">设计展示</EditableText></h4>
-                        <p><EditableText id={project.id + '.mediaDescription'}>{project.mediaDescription || (project.screenAssets ? "视频在前，界面在后；点击均可放大查看" : "结构示意用于说明信息层级")}</EditableText></p>
                       </div>
 
                       {project.video && (

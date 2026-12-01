@@ -13,7 +13,7 @@ test('server-renders the current six-case portfolio and contact information',asy
  const html=await response.text();
  assert.match(html,/<title>Shawnappy 杨潇｜游戏交互设计作品集<\/title>/);
  const ids=[...html.matchAll(/<article id="project-([^"]+)"/g)].map(m=>m[1]);
- assert.deepEqual(ids,['coin-pusher','fishing-game','team-competition','quarantine-gameplay','gem-workshop','extraction-gameplay']);
+ assert.deepEqual(ids,['quarantine-gameplay','fishing-game','team-competition','coin-pusher','gem-workshop','extraction-gameplay']);
  for(const text of ['Shawnappy','杨潇','Tap4Fun','猿族时代','腾讯互娱','网易互娱','15700675264','shawnappi6@foxmail.com']) assert.ok(html.includes(text),`Missing ${text}`);
  assert.doesNotMatch(html,/id="about"|href="#about"/);
  assert.doesNotMatch(html,/data-text-editor="true"/);
