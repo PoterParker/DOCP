@@ -25,6 +25,655 @@
       {
         "text": "理解、选择与情绪。"
       }
+    ],
+    "activity.coin-rewards.frame.0.mark.0": [
+      {
+        "text": "固定目标奖励 /偶发奖励宝箱"
+      }
+    ],
+    "activity.coin-rewards.frame.1.mark.0": [
+      {
+        "text": "偶发奖励强反馈\n"
+      }
+    ],
+    "coin-pusher.focus.1.label": [
+      {
+        "text": "区分常规与偶发奖励"
+      }
+    ],
+    "coin-pusher.focus.3.label": [
+      {
+        "text": "短反馈承接长线追求"
+      }
+    ],
+    "coin-pusher.focus.2.label": [
+      {
+        "text": "突出阶段爆发"
+      }
+    ],
+    "fishing-game.focus.1.label": [
+      {
+        "text": "让鱼获兑现直接收益"
+      }
+    ],
+    "fishing-game.focus.2.label": [
+      {
+        "text": "让每次钓鱼积累目标"
+      }
+    ],
+    "fishing-game.focus.3.label": [
+      {
+        "text": "让付费价值回到钓鱼"
+      }
+    ],
+    "fishing-game.focus.3.description": [
+      {
+        "text": "鱼竿成长，"
+      },
+      {
+        "text": "带动操作体验变化",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "activity.fishing-market.frame.1.mark.0": [
+      {
+        "text": "完成与奖励"
+      }
+    ],
+    "team-competition.focus.0.description": [
+      {
+        "text": "共同舞台与奖励，"
+      },
+      {
+        "text": "建立合作目标",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "team-competition.focus.1.description": [
+      {
+        "text": "队伍状态与进度，"
+      },
+      {
+        "text": "回到同一主页",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "team-competition.focus.2.description": [
+      {
+        "text": "个人修建，"
+      },
+      {
+        "text": "推动共同建筑变化",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "team-competition.result": [
+      {
+        "text": "个人贡献推动共同舞台变化，阶段奖励强化社交合作动力。"
+      }
+    ],
+    "coin-pusher.planningRequirement": [
+      {
+        "text": "投币、炮击、连击与多级奖励同时发生，既要保留爽感，也要让玩家看清行动与收益的关系，并承接合作与付费目标。"
+      }
+    ],
+    "coin-pusher.playerExperience": [
+      {
+        "text": "以宝箱怪为视觉核心，把点击投币、掉币炮击与奖励反馈串成一条路径；用反馈层级区分即时收益、偶发惊喜和长线追求。"
+      }
+    ],
+    "coin-pusher.focus.0.description": [
+      {
+        "text": "投币、掉币、炮击，"
+      },
+      {
+        "text": "围绕同一焦点",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "fishing-game.planningRequirement": [
+      {
+        "text": "围绕钓鱼玩法，以渔市订单和图鉴成就为长短目标，衔接鱼饵消耗与鱼竿成长的付费点。"
+      }
+    ],
+    "coin-pusher.focus.0.label": [
+      {
+        "text": "操作与反馈集中"
+      }
+    ],
+    "coin-pusher.focus.1.description": [
+      {
+        "text": "固定奖励看进度，"
+      },
+      {
+        "text": "偶发宝箱给惊喜",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "coin-pusher.focus.2.description": [
+      {
+        "text": "场景变化与倒计时，"
+      },
+      {
+        "text": "突出阶段爆发",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "coin-pusher.focus.3.description": [
+      {
+        "text": "击杀、积分与兑换，"
+      },
+      {
+        "text": "承接长线追求",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "fishing-game.playerExperience": [
+      {
+        "text": "以收线反馈建立即时满足，鱼市兑现短期收益、图鉴承接持续收集；鱼竿升级则说明投入如何改善后续钓鱼体验。"
+      }
+    ],
+    "fishing-game.focus.0.label": [
+      {
+        "text": "明确当下操作目标"
+      }
+    ],
+    "fishing-game.focus.0.description": [
+      {
+        "text": "突出判定与收线，"
+      },
+      {
+        "text": "先完成一次钓鱼",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "fishing-game.focus.1.description": [
+      {
+        "text": "鱼获交付订单，"
+      },
+      {
+        "text": "立即兑现收益",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "fishing-game.focus.2.description": [
+      {
+        "text": "钓鱼推进图鉴，"
+      },
+      {
+        "text": "让收集持续积累",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "team-competition.planningRequirement": [
+      {
+        "text": "在原活动中加入小队协作，关键是让组队、个人贡献和共同建筑产生可见联系，避免合作只停留在邀请入口。"
+      }
+    ],
+    "team-competition.playerExperience": [
+      {
+        "text": "用总体舞台建立共同目标，在主页呈现四项建筑队伍的状态；个人修建通过建筑变化、阶段奖励和贡献进度回到团队体验。"
+      }
+    ],
+    "team-competition.focus.0.label": [
+      {
+        "text": "先建立共同目标"
+      }
+    ],
+    "team-competition.focus.1.label": [
+      {
+        "text": "让队友贡献持续可见"
+      }
+    ],
+    "team-competition.focus.2.label": [
+      {
+        "text": "把个人操作回写共同进度"
+      }
+    ],
+    "team-competition.focus.3.label": [
+      {
+        "text": "让加速收益回到修建"
+      }
+    ],
+    "team-competition.focus.3.description": [
+      {
+        "text": "倍率与时间，"
+      },
+      {
+        "text": "让加速收益可见",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "quarantine-gameplay.planningRequirement": [
+      {
+        "text": "将主机检疫玩法转为顺畅的 2D 竖屏交互；面对多工具、多判断规则，逐步完成“小游戏教学 → 世界观传达 → 资源识别”。"
+      }
+    ],
+    "quarantine-gameplay.playerExperience": [
+      {
+        "text": "连续安排简单、有爽感的操作波峰，并穿插剧情引入世界观；先示范再撤去提示，让玩家逐渐独立判断，并认识经营资源的用途。"
+      }
+    ],
+    "quarantine-gameplay.focus.0.label": [
+      {
+        "text": "确立核心操作"
+      }
+    ],
+    "quarantine-gameplay.focus.0.description": [
+      {
+        "text": "用"
+      },
+      {
+        "text": "一套交互手势",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "串联三个流程和三种不同反馈",
+        "color": "#f8f2e7"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "quarantine-gameplay.focus.1.label": [
+      {
+        "text": "建立体验旅程"
+      }
+    ],
+    "quarantine-gameplay.focus.1.description": [
+      {
+        "text": "强调前期体验的高频波峰，在玩家"
+      },
+      {
+        "text": "建立价值观念后再引入难度变化和世界观",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "quarantine-gameplay.focus.2.label": [
+      {
+        "text": "用引导区分价值"
+      }
+    ],
+    "quarantine-gameplay.focus.2.description": [
+      {
+        "text": "同一玩法中的不同资源，"
+      },
+      {
+        "text": "用不同的引导强度来传递其价值区别",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "quarantine-gameplay.focus.3.label": [
+      {
+        "text": "开放的玩法循环"
+      }
+    ],
+    "quarantine-gameplay.focus.3.description": [
+      {
+        "text": "可配置和拓展",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "的单次检疫玩法循环。"
+      }
+    ],
+    "quarantine-gameplay.focus.4.label": [
+      {
+        "text": "简明的结算反馈"
+      }
+    ],
+    "quarantine-gameplay.focus.4.description": [
+      {
+        "text": "左划赶走，右滑收留，"
+      },
+      {
+        "text": "简单有效的去留结算通道",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "gem-workshop.planningRequirement": [
+      {
+        "text": "宝石组合、共鸣技能与多种加工规则相互关联，需要让玩家理解搭配条件、属性变化及资源代价，知道下一步如何操作。"
+      }
+    ],
+    "gem-workshop.playerExperience": [
+      {
+        "text": "用槽位、连线与技能点亮解释共鸣关系；在同一工作台查看材料、比较属性并预览加工结果，把养成选择连接到战斗使用。"
+      }
+    ],
+    "gem-workshop.focus.0.label": [
+      {
+        "text": "把共鸣规则变成可见关系"
+      }
+    ],
+    "gem-workshop.focus.0.description": [
+      {
+        "text": "槽位与连线，"
+      },
+      {
+        "text": "直接解释共鸣关系",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "gem-workshop.focus.1.label": [
+      {
+        "text": "说明搭配能带来什么"
+      }
+    ],
+    "gem-workshop.focus.1.description": [
+      {
+        "text": "点亮共鸣技能，"
+      },
+      {
+        "text": "把构筑带回战斗",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "gem-workshop.focus.2.label": [
+      {
+        "text": "切换加工保留比较依据"
+      }
+    ],
+    "gem-workshop.focus.2.description": [
+      {
+        "text": "多种加工，"
+      },
+      {
+        "text": "保留同一比较上下文",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "gem-workshop.focus.3.label": [
+      {
+        "text": "投入前说明消耗与收益"
+      }
+    ],
+    "gem-workshop.focus.3.description": [
+      {
+        "text": "先预览与对比，"
+      },
+      {
+        "text": "再确认资源投入",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "gem-workshop.focus.4.label": [
+      {
+        "text": "批量操作保留损失确认"
+      }
+    ],
+    "gem-workshop.focus.4.description": [
+      {
+        "text": "批量分解前，"
+      },
+      {
+        "text": "明确处理与返还内容",
+        "color": "#a995ff"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "extraction-gameplay.planningRequirement": [
+      {
+        "text": "战前投入、局内搜刮和撤离成败都有代价，需要在各决策时刻说明可投入、可带走与可能损失的资源。"
+      }
+    ],
+    "extraction-gameplay.playerExperience": [
+      {
+        "text": "战前集中查看投入并选择保险保障，局内对比战利品与背包空间，结算明确带回与损失，让玩家据此权衡下一次冒险。"
+      }
+    ],
+    "extraction-gameplay.focus.0.label": [
+      {
+        "text": "出发前看清本轮投入"
+      }
+    ],
+    "extraction-gameplay.focus.0.description": [
+      {
+        "text": "英雄、装备与花费，"
+      },
+      {
+        "text": "战前看清投入",
+        "color": "#ffd166"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "extraction-gameplay.focus.1.label": [
+      {
+        "text": "主动选择失败时的保障"
+      }
+    ],
+    "extraction-gameplay.focus.1.description": [
+      {
+        "text": "选择保险箱，"
+      },
+      {
+        "text": "提前划定损失边界",
+        "color": "#ffd166"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "extraction-gameplay.focus.2.label": [
+      {
+        "text": "让信息服务当前行动"
+      }
+    ],
+    "extraction-gameplay.focus.2.description": [
+      {
+        "text": "战斗信息优先，"
+      },
+      {
+        "text": "详情按需展开",
+        "color": "#ffd166"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "extraction-gameplay.focus.3.label": [
+      {
+        "text": "并排比较再决定带走什么"
+      }
+    ],
+    "extraction-gameplay.focus.3.description": [
+      {
+        "text": "背包与战利品并置，"
+      },
+      {
+        "text": "比较后再取舍",
+        "color": "#ffd166"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "extraction-gameplay.focus.4.label": [
+      {
+        "text": "用结算兑现风险选择"
+      }
+    ],
+    "extraction-gameplay.focus.4.description": [
+      {
+        "text": "成功与失败结算，"
+      },
+      {
+        "text": "说明保留与损失",
+        "color": "#ffd166"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "quarantine-gameplay.coreProblem": [
+      {
+        "text": "通过操作节奏和引导设计，针对新玩法搭建有效的"
+      },
+      {
+        "text": "核心体验流——轻易上手并建立价值认知体系",
+        "color": "#6bd6e6"
+      }
+    ],
+    "fishing-game.coreProblem": [
+      {
+        "text": "让"
+      },
+      {
+        "text": "短期收益与长期目标",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "有序抛出，"
+      },
+      {
+        "text": "关联玩法操作与付费表现",
+        "color": "#ff8e72"
+      },
+      {
+        "text": "，给玩家提供持续的循环和付费动力"
+      }
+    ],
+    "team-competition.coreProblem": [
+      {
+        "text": "解决单人活动改组队后"
+      },
+      {
+        "text": "协作感弱、贡献难感知",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "的问题，以共同舞台串联分工与实时回显，让"
+      },
+      {
+        "text": "个人修建持续联动团队成果",
+        "color": "#6bd6e6"
+      },
+      {
+        "text": "。"
+      }
+    ],
+    "coin-pusher.coreProblem": [
+      {
+        "text": "解决多反馈并发下的"
+      },
+      {
+        "text": "信息杂乱与收益不清",
+        "color": "#a995ff"
+      },
+      {
+        "text": "问题，通过单一操作焦点与"
+      },
+      {
+        "text": "多级反馈分层",
+        "color": "#a995ff"
+      },
+      {
+        "text": "，兼顾操作爽感与收益可读性。"
+      }
+    ],
+    "gem-workshop.coreProblem": [
+      {
+        "text": "解决复杂养成"
+      },
+      {
+        "text": "规则难懂、改造决策有顾虑",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "的问题，用槽位连线"
+      },
+      {
+        "text": "将共鸣关系可视化",
+        "color": "#ff8a68"
+      },
+      {
+        "text": "，并以同台预览和确认降低投入门槛。"
+      }
+    ],
+    "extraction-gameplay.coreProblem": [
+      {
+        "text": "解决高风险玩法"
+      },
+      {
+        "text": "代价不清、局内取舍低效",
+        "color": "#ffd166"
+      },
+      {
+        "text": "的问题，借保险保底与"
+      },
+      {
+        "text": "双背包并置对比",
+        "color": "#ffd166"
+      },
+      {
+        "text": "，让投入、取舍与损益全程可预期。"
+      }
+    ],
+    "context.problem-label": [
+      {
+        "text": "体验设计导向"
+      }
     ]
   }
 }
